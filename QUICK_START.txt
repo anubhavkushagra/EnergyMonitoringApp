@@ -1,0 +1,40 @@
+═══════════════════════════════════════════════════════════
+    ENERGY MONITOR APP - QUICK START GUIDE
+═══════════════════════════════════════════════════════════
+
+🎯 EASIEST WAY (Recommended):
+
+1. Install "Expo Go" app on your Android phone from Play Store
+
+2. Open terminal/command prompt and run:
+   cd EnergyMonitorExpo
+   npm start
+
+3. Scan the QR code with Expo Go app
+
+4. Done! App loads on your phone in 10-20 seconds
+
+═══════════════════════════════════════════════════════════
+
+📱 ALTERNATIVE: Run in Web Browser
+
+   cd EnergyMonitorExpo
+   npm run web
+
+   (Opens automatically in browser)
+
+═══════════════════════════════════════════════════════════
+
+✅ NO NEED TO INSTALL:
+   ❌ Android Studio
+   ❌ Java/JDK
+   ❌ Android SDK
+   ❌ Emulators
+
+Just install Expo Go on your phone and you're ready!
+
+═══════════════════════════════════════════════════════════
+
+📖 For detailed instructions, see SETUP_GUIDE.md
+
+═══════════════════════════════════════════════════════════
